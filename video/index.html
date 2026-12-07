@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Animasi untuk Bisnis | Muhamad Rezki</title>
+<meta name="description" content="Video animasi pendek yang menjelaskan produk atau bisnismu. Naskah, suara, subtitle dan animasi dikerjakan semua. Rp1.000.000 untuk 3 video.">
+<meta name="theme-color" content="#f5f5f4">
+<link rel="canonical" href="https://muhmdrezki.github.io/video/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Video animasi untuk bisnis, Rp1 juta untuk 3 video">
+<meta property="og:description" content="Video animasi pendek untuk Reels, TikTok dan Shorts. Naskah, suara, subtitle dan animasi sudah termasuk.">
+<meta property="og:image" content="https://muhmdrezki.github.io/video/media/janjiin.jpg">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=satoshi@400,500,700,900&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  /* Page-specific additions; everything else comes from the main site's style.css. */
+  .v-hero { padding: clamp(64px, 10vh, 120px) var(--pad-x) var(--pad-y); }
+  .v-hero h1 {
+    font-size: clamp(2.3rem, 5.6vw, 4.4rem); font-weight: 700; line-height: 1.02;
+    letter-spacing: -0.04em; max-width: 16ch; margin: 22px 0 26px; text-wrap: balance;
+  }
+  .v-lede { font-size: clamp(16px, 1.4vw, 19px); line-height: 1.7; color: var(--ink-soft); max-width: 52ch; }
+  .v-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .v-price-tag { margin-top: 22px; font-size: 13px; color: var(--ink-faint); }
+  .v-price-tag b { color: var(--ink); }
+
+  .v-samples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: clamp(24px, 3vw, 40px); }
+  .v-sample video {
+    width: 100%; aspect-ratio: 9 / 16; display: block; background: var(--surface);
+    border: 1px solid var(--line); object-fit: cover;
+  }
+  .v-sample h3 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; margin-top: 16px; }
+  .v-sample p { font-size: 14px; line-height: 1.6; color: var(--ink-soft); margin-top: 6px; }
+  .v-tag {
+    display: inline-block; margin-top: 12px; font-size: 10px; font-weight: 500; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--accent-deep); background: var(--accent-tint); padding: 5px 9px;
+  }
+
+  .v-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .v-cell { padding: 26px 24px 28px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .v-cell .n { font-size: 11px; font-weight: 500; letter-spacing: 0.16em; color: var(--accent-deep); }
+  .v-cell h3 { font-size: 17px; font-weight: 700; letter-spacing: -0.015em; margin-top: 12px; }
+  .v-cell p { font-size: 14px; line-height: 1.6; color: var(--ink-soft); margin-top: 8px; }
+
+  .v-price { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .v-price-card { background: var(--bg); border: 1px solid var(--line); padding: clamp(26px, 3vw, 40px); }
+  .v-amount { font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 900; letter-spacing: -0.045em; line-height: 1; }
+  .v-amount-sub { margin-top: 10px; font-size: 14px; color: var(--ink-faint); }
+  .v-list { list-style: none; padding: 0; margin: 26px 0 30px; }
+  .v-list li { font-size: 15px; line-height: 1.5; padding: 11px 0 11px 26px; border-top: 1px solid var(--line-soft); position: relative; }
+  .v-list li::before { content: ''; position: absolute; left: 2px; top: 19px; width: 12px; height: 2px; background: var(--accent); }
+  .v-notes p { font-size: 15px; line-height: 1.7; color: var(--ink-soft); }
+  .v-notes p + p { margin-top: 16px; }
+  .v-notes b { color: var(--ink); }
+
+  .v-faq details { border-top: 1px solid var(--line); padding: 20px 0; }
+  .v-faq details:last-child { border-bottom: 1px solid var(--line); }
+  .v-faq summary { font-size: 17px; font-weight: 700; letter-spacing: -0.015em; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  .v-faq summary::-webkit-details-marker { display: none; }
+  .v-faq summary::after { content: '+'; color: var(--accent-deep); font-weight: 500; }
+  .v-faq details[open] summary::after { content: '−'; }
+  .v-faq p { font-size: 15px; line-height: 1.7; color: var(--ink-soft); margin-top: 12px; max-width: 68ch; }
+
+  @media (max-width: 900px) { .v-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .v-grid { grid-template-columns: 1fr; } }
+  .btn--wa { font-size: 15px; padding: 16px 26px; }
+  .v-section-title { margin: 18px 0 clamp(32px, 5vh, 52px); }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="nav-brand" href="../">
+      <b>Muhamad Rezki</b>
+      <span>Bandung</span>
+    </a>
+    <div class="nav-links">
+      <a href="#contoh">Contoh</a>
+      <a href="#isi">Yang didapat</a>
+      <a href="#harga">Harga</a>
+      <a class="btn btn--solid" href="#" data-wa>Chat WhatsApp</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="v-hero">
+  <div class="wrap">
+    <div class="eyebrow" data-reveal><span>Jasa video animasi</span></div>
+    <h1 data-reveal data-delay="60">Video animasi pendek yang menjelaskan bisnismu.</h1>
+    <p class="v-lede" data-reveal data-delay="120">Untuk Reels, TikTok dan Shorts. Saya bantu tulis naskahnya, siapkan suaranya, lalu animasikan semuanya. Kamu cukup cerita soal produk dan pelangganmu.</p>
+    <div class="v-actions" data-reveal data-delay="180">
+      <a class="btn btn--solid btn--wa" href="#" data-wa>Chat WhatsApp</a>
+      <a class="btn btn--ghost" href="#contoh">Lihat contoh video</a>
+    </div>
+    <p class="v-price-tag" data-reveal data-delay="220"><b>Rp1.000.000 untuk 3 video.</b> Naskah, suara dan animasi sudah termasuk.</p>
+  </div>
+</section>
+
+<section class="section section--tinted" id="contoh">
+  <div class="wrap">
+    <div class="eyebrow" data-reveal><span>Contoh video</span></div>
+    <h2 class="section-title v-section-title" data-reveal data-delay="60">Seperti ini hasilnya.</h2>
+    <div class="v-samples">
+      <figure class="v-sample" data-reveal data-delay="80">
+        <video controls playsinline preload="none" poster="media/janjiin.jpg" aria-label="Contoh video: aplikasi booking barbershop">
+          <source src="media/janjiin.mp4" type="video/mp4">
+        </video>
+        <span class="v-tag">Contoh, brand fiktif</span>
+        <h3>Penjelasan produk</h3>
+        <p>Aplikasi booking barbershop: masalah pelanggan, cara kerja aplikasinya, lalu ajakan untuk mencoba. Brand-nya karangan, dibuat khusus sebagai contoh.</p>
+      </figure>
+      <figure class="v-sample" data-reveal data-delay="140">
+        <video controls playsinline preload="none" poster="media/aturhr.jpg" aria-label="Video produk AturHR tentang sisa cuti">
+          <source src="media/aturhr.mp4" type="video/mp4">
+        </video>
+        <span class="v-tag">Produk asli</span>
+        <h3>Cerita pelanggan</h3>
+        <p>Untuk AturHR, aplikasi HR yang saya bangun. Satu cerita sehari-hari di kantor yang berakhir di fitur yang menyelesaikannya.</p>
+      </figure>
+      <figure class="v-sample" data-reveal data-delay="200">
+        <video controls playsinline preload="none" poster="media/ai-belajar.jpg" aria-label="Video edukasi tentang cara belajar dengan AI">
+          <source src="media/ai-belajar.mp4" type="video/mp4">
+        </video>
+        <span class="v-tag">Konten edukasi</span>
+        <h3>Edukasi dan tips</h3>
+        <p>Dari channel saya sendiri. Satu ide yang diuji dulu, lalu dijelaskan dengan cerita dan contoh yang gampang diingat.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="isi">
+  <div class="wrap">
+    <div class="eyebrow" data-reveal><span>Yang kamu dapat</span></div>
+    <h2 class="section-title v-section-title" data-reveal data-delay="60">Dari ide sampai video jadi.</h2>
+    <div class="v-grid" data-reveal data-delay="100">
+      <div class="v-cell"><span class="n">01</span><h3>Naskah</h3><p>Saya tulis dari ceritamu: masalah pelanggan, produkmu, lalu ajakan di akhir. Kamu setujui dulu sebelum lanjut.</p></div>
+      <div class="v-cell"><span class="n">02</span><h3>Storyboard</h3><p>Sketsa tiap adegan, supaya kamu lihat arahnya sebelum dianimasikan.</p></div>
+      <div class="v-cell"><span class="n">03</span><h3>Suara narasi</h3><p>Suara AI bahasa Indonesia. Kalau mau suara sendiri, kamu bisa rekam dan saya pakai.</p></div>
+      <div class="v-cell"><span class="n">04</span><h3>Animasi</h3><p>Warna, logo dan nama produkmu. Karakter dan adegan dibuat sesuai bisnismu.</p></div>
+      <div class="v-cell"><span class="n">05</span><h3>Subtitle dan efek suara</h3><p>Tetap jelas walau ditonton tanpa suara, seperti kebanyakan orang menonton di HP.</p></div>
+      <div class="v-cell"><span class="n">06</span><h3>Siap posting</h3><p>Format vertikal 1080x1920 untuk Reels, TikTok dan Shorts. Durasi sekitar 30 sampai 45 detik.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tinted" id="harga">
+  <div class="wrap">
+    <div class="eyebrow" data-reveal><span>Harga</span></div>
+    <h2 class="section-title v-section-title" data-reveal data-delay="60">Satu paket, harga jelas.</h2>
+    <div class="v-price">
+      <div class="v-price-card" data-reveal data-delay="100">
+        <div class="v-amount">Rp1.000.000</div>
+        <div class="v-amount-sub">untuk 3 video, sekitar Rp333 ribu per video</div>
+        <ul class="v-list">
+          <li>3 video animasi, 30 sampai 45 detik</li>
+          <li>Naskah, storyboard, suara, subtitle, efek suara</li>
+          <li>2 kali revisi per video</li>
+          <li>Selesai sekitar 7 hari kerja setelah naskah disetujui</li>
+        </ul>
+        <a class="btn btn--solid btn--wa" href="#" data-wa>Tanya lewat WhatsApp</a>
+      </div>
+      <div class="v-notes" data-reveal data-delay="160">
+        <p><b>Cara kerjanya.</b> Kita ngobrol sebentar di WhatsApp soal produk dan pelangganmu. Saya kirim naskah, lalu storyboard. Setelah kamu setuju, baru saya kerjakan animasinya.</p>
+        <p><b>Pembayaran.</b> 50% di awal, 50% saat video selesai.</p>
+        <p><b>Cocok untuk</b> usaha kecil, aplikasi dan startup yang perlu menjelaskan produknya dengan singkat di media sosial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="eyebrow" data-reveal><span>Pertanyaan</span></div>
+    <h2 class="section-title v-section-title" data-reveal data-delay="60">Yang sering ditanyakan.</h2>
+    <div class="v-faq" data-reveal data-delay="100">
+      <details>
+        <summary>Saya belum punya naskah. Bisa?</summary>
+        <p>Bisa, justru itu bagian dari paketnya. Kamu cukup cerita soal produk, siapa pelanggannya dan masalah apa yang diselesaikan. Saya yang menyusun ceritanya.</p>
+      </details>
+      <details>
+        <summary>Bisa pakai logo dan warna brand saya?</summary>
+        <p>Bisa. Kirim logo dan warna brand, nanti saya pakai di seluruh video dan di layar penutup.</p>
+      </details>
+      <details>
+        <summary>Bisa format landscape untuk YouTube atau presentasi?</summary>
+        <p>Bisa. Bilang saja di awal supaya adegannya disusun untuk layar lebar.</p>
+      </details>
+      <details>
+        <summary>Kalau cuma butuh 1 video?</summary>
+        <p>Chat dulu saja, kita bicarakan sesuai kebutuhanmu.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kontak">
+  <div class="wrap">
+    <div class="contact-intro">
+      <h2 data-reveal data-delay="60">Mau bikin video?</h2>
+      <p data-reveal data-delay="120">Ceritakan sedikit soal bisnismu lewat WhatsApp. Saya balas dengan ide cerita untuk video pertamamu.</p>
+    </div>
+    <div data-reveal data-delay="180">
+      <a class="contact-row" href="#" data-wa>
+        <span class="contact-label">WhatsApp</span>
+        <span class="contact-meta">Chat sekarang →</span>
+      </a>
+      <a class="contact-row" href="../">
+        <span class="contact-label">Tentang saya</span>
+        <span class="contact-meta">muhmdrezki.github.io →</span>
+      </a>
+    </div>
+    <div class="colophon">
+      <span>© 2026 Muhamad Rezki</span>
+      <span>Bandung, Indonesia</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(() => {
+  // The WhatsApp number lives here only. International format, digits only (62...).
+  const WA_NUMBER = '62XXXXXXXXXX';
+  const WA_TEXT = 'Halo Rezki, saya lihat contoh video animasinya. Saya mau tanya soal video untuk bisnis saya.';
+  const href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT);
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = href; a.target = '_blank'; a.rel = 'noopener'; });
+
+  // Only one sample plays at a time.
+  const vids = document.querySelectorAll('.v-sample video');
+  vids.forEach(v => v.addEventListener('play', () => vids.forEach(o => { if (o !== v) o.pause(); })));
+
+  // Same scroll reveal as the main site.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target; io.unobserve(el);
+    setTimeout(() => el.classList.add('is-in'), Number(el.dataset.delay) || 0);
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
